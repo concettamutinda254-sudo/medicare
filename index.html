@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare - Your Health, Our Priority</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 8:00 PM</span>
+            <span><i class="fas fa-phone"></i> +254 740432204</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            <h1>Medi<span>Care</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="departments.html">Departments</a></li>
+            </ul>
+        </nav>
+        <div class="header-search">
+            <div class="search-wrapper">
+                <input type="text" id="header-search" placeholder="Search services..." autocomplete="off">
+                <button class="search-submit" aria-label="Search"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="search-dropdown" id="search-dropdown">
+                <div class="search-dropdown-header">Our Services</div>
+                <a href="#Pediatrics" class="search-suggestion">
+                    <img src="images/surgeon-team-operating-room.jpg" alt="Pediatrics">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Pediatrics</span>
+                        <span class="search-suggestion-meta">From KSh 1,800</span>
+                    </div>
+                </a>
+                <a href="#general-checkup" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=100" alt="General Checkup">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">General Checkup</span>
+                        <span class="search-suggestion-meta">From KSh 1,500</span>
+                    </div>
+                </a>
+                <a href="#pharmacy" class="search-suggestion">
+                    <img src="images/doctor-with-clipboard.jpg" alt="Pharmacy">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Pharmacy</span>
+                        <span class="search-suggestion-meta">Open 24/7</span>
+                    </div>
+                </a>
+                <a href="#cardiology" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=100" alt="Cardiology">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Cardiology</span>
+                        <span class="search-suggestion-meta">From KSh 3,500</span>
+                    </div>
+                </a>
+                <a href="#dentistry" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=100" alt="Dentistry">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Dentistry</span>
+                        <span class="search-suggestion-meta">From KSh 2,000</span>
+                    </div>
+                </a>
+                <a href="#laboratory" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=100" alt="Laboratory">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Laboratory</span>
+                        <span class="search-suggestion-meta">From KSh 800</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <button class="mobile-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to MediCare</h2>
+            <h1>Your Health, Our Priority</h1>
+            <p>Professional healthcare services delivered with compassion and excellence.</p>
+            <a href="#services" class="hero-btn">Our Services</a>
+        </div>
+    </section>
+    <!-- QUICK ACTIONS -->
+    <section class="quick-actions">
+            <div class="action-card" style="background-image: url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600');">
+                <div class="action-overlay">
+                    <div class="action-icon"><i class="fas fa-user-doctor"></i></div>
+                    <h3>Find a Doctor</h3>
+                    <p>Expert doctors at your service</p>
+                    <a href="doctors.html">Learn More</a>
+                </div>
+            </div>
+
+            <div class="action-card" style="background-image: url('https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=600');">
+                <div class="action-overlay">
+                    <div class="action-icon"><i class="fas fa-calendar"></i></div>
+                    <h3>Book Appointment</h3>
+                    <p>Easy and quick scheduling</p>
+                     <a href="appointment.html?specialty=Cardiology">Book Now</a>
+                </div>
+            </div>
+
+            <div class="action-card" style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600');">
+                <div class="action-overlay">
+                    <div class="action-icon"><i class="fas fa-hospital"></i></div>
+                    <h3>Departments</h3>
+                    <p>All specialities covered</p>
+                    <a href="departments.html">Explore</a>
+                </div>
+            </div>
+
+            <div class="action-card" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600');">
+                <div class="action-overlay">
+                    <div class="action-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>Our Services</h3>
+                    <p>Quality care for everyone</p>
+                    <a href="#services">View All</a>
+                </div>
+            </div>
+    </section>
+     <!-- SERVICES SECTION -->
+     <section class="services" id="services">
+         <h2>Our Services</h2>
+         <p class="services-subtitle">Comprehensive healthcare services tailored to meet all your medical needs</p>
+         <div class="services-grid">
+
+              <div class="service-card" id="Pediatrics">
+                 <img src="images/surgeon-team-operating-room.jpg" alt="Pediatrics">
+                 <h3>H.O.D Pediatrics concetta Rwamba</h3>
+                 <p>Specialized healthcare for infants and children</p>
+                 <span class="price">From KSh 1,800</span>
+                 <button onclick="window.location.href='appointment.html?specialty=Pediatrics'">Book Now</button>
+             </div>
+
+             <div class="service-card" id="general-checkup">
+                 <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400" alt="General Checkup">
+                 <h3>General Checkup</h3>
+                 <p>Comprehensive health examinations for all ages</p>
+                 <span class="price">From KSh 1,500</span>
+                 <button onclick="window.location.href='appointment.html?specialty=General%20Checkup'">Book Now</button>
+             </div>
+
+               <div class="service-card" id="pharmacy">
+                 <img src="images/doctor-with-clipboard.jpg" alt="Pharmacy">
+                 <h3>Pharmacist Lusenaka</h3>
+                 <p>Quality medicines and pharmaceutical care</p>
+                 <span class="price">Open 24/7</span>
+                 <button onclick="window.location.href='appointment.html?specialty=Pharmacy'">Learn More</button>
+             </div>
+
+             <div class="service-card" id="cardiology">
+                 <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400" alt="Cardiology">
+                 <h3>Cardiology</h3>
+                 <p>Expert heart care and cardiovascular treatment</p>
+                 <span class="price">From KSh 3,500</span>
+                 <button onclick="window.location.href='appointment.html?specialty=Cardiology'">Book Now</button>
+             </div>
+
+             <div class="service-card" id="dentistry">
+                 <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400" alt="Dentistry">
+                 <h3>Dentistry</h3>
+                 <p>Complete dental care for a healthy smile</p>
+                 <span class="price">From KSh 2,000</span>
+                 <button onclick="window.location.href='appointment.html?specialty=Dentistry'">Book Now</button>
+             </div>
+
+           
+
+             <div class="service-card" id="laboratory">
+                 <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=400" alt="Laboratory">
+                 <h3>Laboratory</h3>
+                 <p>Advanced diagnostic testing and analysis</p>
+                 <span class="price">From KSh 800</span>
+                 <button onclick="window.location.href='appointment.html?specialty=Laboratory'">Book Now</button>
+             </div>
+
+
+        </div>
+    </section>
+    <!-- OFFERS SECTION -->
+    <section class="offers" id="offers">
+        <h2>Special Offers</h2>
+        <p class="offers-subtitle">Take advantage of our limited-time promotions and packages</p>
+        <div class="offers-grid">
+
+            <div class="offer-card">
+                <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=600" alt="Free Checkup">
+                <div class="offer-text">
+                    <h3>Free First Checkup</h3>
+                    <p>New patients get their first general checkup absolutely free</p>
+                    <span class="badge">NEW PATIENTS</span>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=600" alt="Family Package">
+                <div class="offer-text">
+                    <h3>Family Health Package</h3>
+                    <p>Comprehensive checkup for the whole family at 30% off</p>
+                    <span class="badge">30% OFF</span>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=600" alt="Lab Offer">
+                <div class="offer-text">
+                    <h3>Lab Tests Bundle</h3>
+                    <p>Get 5 lab tests for the price of 3 every weekend</p>
+                    <span class="badge">WEEKEND DEAL</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Contact us: medicare@health.com | +254 740432204</p>
+        <ul>
+            <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+        </ul>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MediCare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

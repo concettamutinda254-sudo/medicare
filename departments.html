@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments - MediCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 8:00 PM</span>
+            <span><i class="fas fa-phone"></i> +254 740432204</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            <h1>Medi<span>Care</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="departments.html" class="active">Departments</a></li>
+            </ul>
+        </nav>
+        <div class="header-search">
+            <div class="search-wrapper">
+                <input type="text" id="header-search" placeholder="Search services..." autocomplete="off">
+                <button class="search-submit" aria-label="Search"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="search-dropdown" id="search-dropdown">
+                <div class="search-dropdown-header">Our Services</div>
+                <a href="#Pediatrics" class="search-suggestion">
+                    <img src="images/surgeon-team-operating-room.jpg" alt="Pediatrics">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Pediatrics</span>
+                        <span class="search-suggestion-meta">From KSh 1,800</span>
+                    </div>
+                </a>
+                <a href="#general-checkup" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=100" alt="General Checkup">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">General Checkup</span>
+                        <span class="search-suggestion-meta">From KSh 1,500</span>
+                    </div>
+                </a>
+                <a href="#pharmacy" class="search-suggestion">
+                    <img src="images/doctor-with-clipboard.jpg" alt="Pharmacy">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Pharmacy</span>
+                        <span class="search-suggestion-meta">Open 24/7</span>
+                    </div>
+                </a>
+                <a href="#cardiology" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=100" alt="Cardiology">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Cardiology</span>
+                        <span class="search-suggestion-meta">From KSh 3,500</span>
+                    </div>
+                </a>
+                <a href="#dentistry" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=100" alt="Dentistry">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Dentistry</span>
+                        <span class="search-suggestion-meta">From KSh 2,000</span>
+                    </div>
+                </a>
+                <a href="#laboratory" class="search-suggestion">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=100" alt="Laboratory">
+                    <div class="search-suggestion-info">
+                        <span class="search-suggestion-name">Laboratory</span>
+                        <span class="search-suggestion-meta">From KSh 800</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <button class="mobile-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1400');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Our Departments</h1>
+            <p>World class medical departments staffed by expert professionals</p>
+        </div>
+    </section>
+
+    <!-- DEPARTMENTS SECTION -->
+    <section class="departments">
+        <div class="dept-grid">
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-heart-pulse"></i></div>
+                <h3>Cardiology</h3>
+                <p>Expert heart care and cardiovascular treatment for all conditions.</p>
+                <ul>
+                    <li>Heart disease treatment</li>
+                    <li>ECG and stress tests</li>
+                    <li>Cardiac surgery</li>
+                </ul>
+                <a href="appointment.html?specialty=Cardiology">Book Now</a>
+            </div>
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-tooth"></i></div>
+                <h3>Dentistry</h3>
+                <p>Complete dental care for a healthy and confident smile.</p>
+                <ul>
+                    <li>Teeth cleaning</li>
+                    <li>Root canal treatment</li>
+                    <li>Dental implants</li>
+                </ul>
+                <a href="appointment.html?specialty=Dentistry">Book Now</a>
+            </div>
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-baby"></i></div>
+                <h3>Pediatrics</h3>
+                <p>Specialized healthcare for infants, children and adolescents.</p>
+                <ul>
+                    <li>Child vaccinations</li>
+                    <li>Growth monitoring</li>
+                    <li>Pediatric surgery</li>
+                </ul>
+                <a href="appointment.html?specialty=Pediatrics">Book Now</a>
+            </div>
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-brain"></i></div>
+                <h3>Neurology</h3>
+                <p>Advanced diagnosis and treatment of nervous system disorders.</p>
+                <ul>
+                    <li>Brain disorders</li>
+                    <li>Stroke treatment</li>
+                    <li>Epilepsy care</li>
+                </ul>
+                <a href="appointment.html?specialty=Neurology">Book Now</a>
+            </div>
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-bone"></i></div>
+                <h3>Orthopedics</h3>
+                <p>Treatment of bones, joints, muscles and sports injuries.</p>
+                <ul>
+                    <li>Joint replacement</li>
+                    <li>Sports injury treatment</li>
+                    <li>Spine surgery</li>
+                </ul>
+                <a href="appointment.html?specialty=Orthopedics">Book Now</a>
+            </div>
+
+            <div class="dept-card">
+                <div class="dept-icon"><i class="fas fa-eye"></i></div>
+                <h3>Ophthalmology</h3>
+                <p>Comprehensive eye care and vision correction services.</p>
+                <ul>
+                    <li>Eye examinations</li>
+                    <li>Cataract surgery</li>
+                    <li>Laser eye treatment</li>
+                </ul>
+                <a href="appointment.html?specialty=Ophthalmology">Book Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Contact us: medicare@health.com | +254 740432204</p>
+        <ul>
+            <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+        </ul>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MediCare. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
